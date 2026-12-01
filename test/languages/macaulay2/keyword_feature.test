@@ -1,0 +1,127 @@
+and
+break
+do
+else
+for
+from
+if
+in
+list
+not
+or
+return
+then
+try
+while
+
+----------------------------------------------------
+
+[
+	["keyword", "and"],
+	["keyword", "break"],
+	["keyword", "do"],
+	["keyword", "else"],
+	["keyword", "for"],
+	["keyword", "from"],
+	["keyword", "if"],
+	["keyword", "in"],
+	["keyword", "list"],
+	["keyword", "not"],
+	["keyword", "or"],
+	["keyword", "return"],
+	["keyword", "then"],
+	["keyword", "try"],
+	["keyword", "while"]
+]
+
+----------------------------------------------------
+
+Checks some keywords.
+
+----------------------------------------------------
+
+[
+	["keyword", "and"],
+	["keyword", "break"],
+	["keyword", "do"],
+	["keyword", "else"],
+	["keyword", "for"],
+	["keyword", "from"],
+	["keyword", "if"],
+	["keyword", "in"],
+	["keyword", "list"],
+	["keyword", "not"],
+	["keyword", "or"],
+	["keyword", "return"],
+	["keyword", "then"],
+	["keyword", "try"],
+	["keyword", "while"],
+	["comment", "----------------------------------------------------"],
+	"\n\n[\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"and\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"break\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"do\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"else\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"for\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"from\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"if\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"in\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"list\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"not\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"or\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"return\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"then\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"try\""],
+	"],\n\t[",
+	["string", "\"keyword\""],
+	", ",
+	["string", "\"while\""],
+	"]\n]\n\n",
+	["comment", "----------------------------------------------------"],
+	"\n\nChecks some keywords."
+]
+
+----------------------------------------------------
+
+Checks some keywords.

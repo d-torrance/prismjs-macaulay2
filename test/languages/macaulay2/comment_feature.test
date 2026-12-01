@@ -1,0 +1,36 @@
+-- a line comment
+x = 1 -- a trailing comment
+-* a block
+   comment *-
+y = -* inline *- 2
+x<--1
+a|--b
+"not -- a comment"
+toString \-- a comment after an operator
+toString \-* also a comment *- {1, 2}
+-* unterminated
+
+----------------------------------------------------
+
+[
+	["comment", "-- a line comment"],
+	"\nx = 1 ",
+	["comment", "-- a trailing comment"],
+	["comment", "-* a block\n   comment *-"],
+	"\ny = ",
+	["comment", "-* inline *-"],
+	" 2\nx<--1\na|--b\n",
+	["string", "\"not -- a comment\""],
+	["function", "toString"],
+	" \\",
+	["comment", "-- a comment after an operator"],
+	["function", "toString"],
+	" \\",
+	["comment", "-* also a comment *-"],
+	" {1, 2}\n",
+	["comment", "-* unterminated"]
+]
+
+----------------------------------------------------
+
+Checks line and block comments, including after the operator \, and checks that the operators <- and |- followed by a minus sign are not comments.

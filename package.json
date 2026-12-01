@@ -1,0 +1,79 @@
+{
+  "name": "prismjs-macaulay2",
+  "version": "0.1.0",
+  "description": "Prism syntax highlighting for Macaulay2",
+  "keywords": [
+    "macaulay2",
+    "prism",
+    "prismjs",
+    "refractor",
+    "syntax-highlighting"
+  ],
+  "author": "Doug Torrance",
+  "license": "MIT",
+  "homepage": "https://github.com/d-torrance/prismjs-macaulay2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d-torrance/prismjs-macaulay2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/d-torrance/prismjs-macaulay2/issues"
+  },
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "src/macaulay2.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./index.d.ts",
+        "default": "./src/macaulay2.js"
+      },
+      "require": {
+        "types": "./index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./dist/*": "./dist/*",
+    "./themes/*": "./themes/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/",
+    "generate-grammar/macaulay2.js.in",
+    "src/",
+    "themes/",
+    "index.d.ts",
+    "index.d.cts"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "build": "rollup -c",
+    "prepack": "npm run build",
+    "test": "npm run typecheck && node --test test/test.js",
+    "typecheck": "tsc --project test/types",
+    "update": "M2 --script generate-grammar/generate-grammar.m2",
+    "format": "prettier --write .",
+    "lint": "prettylint . && eslint ."
+  },
+  "peerDependencies": {
+    "prismjs": "^1.29.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.1.1",
+    "@eslint/markdown": "^9.0.0",
+    "@rollup/plugin-terser": "^1.0.2",
+    "@types/prismjs": "^1.26.6",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "jiti": "^2.7.0",
+    "prettier": "^3.10.1",
+    "prettylint": "^2.0.0",
+    "prismjs": "^1.30.0",
+    "refractor": "^5.0.0",
+    "rollup": "^4.69.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

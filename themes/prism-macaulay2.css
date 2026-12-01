@@ -1,0 +1,31 @@
+/**
+ * Prism theme used by the Macaulay2 documentation
+ * 2018 P. Zinn-Justin
+ *
+ * Only token colors are set, so load it after another Prism theme
+ * (e.g., the default prism.css) for backgrounds, fonts, etc.
+ */
+
+.token.comment {
+  color: #607080;
+}
+
+.token.constant {
+  color: #004060;
+}
+
+.token.string {
+  color: #8b2252;
+}
+
+.token.keyword {
+  color: #a020f0;
+}
+
+.token.function {
+  color: #0000ff;
+}
+
+.token.class-name {
+  color: #1c701c;
+}

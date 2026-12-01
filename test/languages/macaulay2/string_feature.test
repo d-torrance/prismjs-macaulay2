@@ -1,0 +1,97 @@
+""
+"foo"
+"a \"quoted\" word"
+"multi
+line"
+///foo///
+///a "string" with quotes///
+///a // b///
+////foo/////
+///foo////
+///
+
+----------------------------------------------------
+
+[
+	["string", "\"\""],
+	["string", "\"foo\""],
+	["string", "\"a \\\"quoted\\\" word\""],
+	["string", "\"multi\nline\""],
+	["string", "///foo///"],
+	["string", "///a \"string\" with quotes///"],
+	["string", "///a // b///"],
+	["string", "////foo/////"],
+	["string", "///foo////\n///"]
+]
+
+----------------------------------------------------
+
+Checks double-quoted strings and triple-slash strings, where a run of an odd number (at least three) of slashes ends the string.
+
+----------------------------------------------------
+
+[
+	["string", "\"\""],
+	["string", "\"foo\""],
+	["string", "\"a \\\"quoted\\\" word\""],
+	["string", "\"multi\nline\""],
+	["string", "///foo///"],
+	["string", "///a \"string\" with quotes///"],
+	["string", "///a // b///"],
+	["string", "////foo/////"],
+	["string", "///foo////\n///"],
+	["comment", "----------------------------------------------------"],
+	"\n\n[\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"\\\"\\\"\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"\\\"foo\\\"\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"\\\"a \\\\\\\"quoted\\\\\\\" word\\\"\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"\\\"multi\\nline\\\"\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"///foo///\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"///a \\\"string\\\" with quotes///\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"///a // b///\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"////foo/////\""],
+	"],\n\t[",
+	["string", "\"string\""],
+	", ",
+	["string", "\"///foo////\\n///\""],
+	"]\n]\n\n",
+	["comment", "----------------------------------------------------"],
+	"\n\nChecks double-quoted strings ",
+	["keyword", "and"],
+	" triple-slash strings, where a ",
+	["function", "run"],
+	["keyword", "of"],
+	" an ",
+	["function", "odd"],
+	["function", "number"],
+	" (at least three) ",
+	["keyword", "of"],
+	" slashes ends the string."
+]
+
+----------------------------------------------------
+
+Checks double-quoted strings and triple-slash strings, where a run of an odd number (at least three) of slashes ends the string.

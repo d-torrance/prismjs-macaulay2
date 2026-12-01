@@ -1,0 +1,53 @@
+// @M2BANNER@
+
+/**
+ * Prism grammar for Macaulay2.
+ *
+ * The default export follows refractor's syntax convention, so it can be
+ * passed to `refractor.register`.  If a global `Prism` object already exists
+ * (e.g., after `import "prismjs"` or loading prism.js with a script tag), the
+ * grammar is registered with it immediately.
+ *
+ * @param {{ languages: object }} Prism the Prism object, or refractor
+ */
+export default function macaulay2(Prism) {
+  Prism.languages.macaulay2 = {
+    comment: [
+      {
+        pattern: /(^|[^<|])-\*[\s\S]*?(?:\*-|$)/,
+        lookbehind: true,
+      },
+      {
+        pattern: /(^|[^<|])--.*/,
+        lookbehind: true,
+        greedy: true,
+      },
+    ],
+    string: [
+      {
+        pattern: /"(?:\\[\s\S]|(?!")[^\\])*"/,
+        greedy: true,
+      },
+      {
+        pattern: /\/\/\/(\/(?!\/)|(?:\/\/)+(?!\/)|[^/])*(?:\/\/)+\/(?!\/)/,
+        greedy: true,
+      },
+    ],
+    keyword:
+      /\b(?:@M2KEYWORDS@)\b/,
+    "class-name":
+      /\b(?:@M2DATATYPES@)\b/,
+    function:
+      /\b(?:@M2FUNCTIONS@)\b/,
+    constant:
+      /\b(?:@M2CONSTANTS@)\b/,
+  };
+  Prism.languages.m2 = Prism.languages.macaulay2;
+}
+
+macaulay2.displayName = "macaulay2";
+macaulay2.aliases = ["m2"];
+
+if (typeof globalThis !== "undefined" && globalThis.Prism) {
+  macaulay2(globalThis.Prism);
+}
