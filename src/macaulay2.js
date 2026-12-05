@@ -1,6 +1,14 @@
 // Auto-generated for Macaulay2-1.26.11. Do not modify this file manually.
 
 /**
+ * prismjs-macaulay2 <https://github.com/d-torrance/prismjs-macaulay2>
+ *
+ * @license MIT
+ * @copyright 2018 Paul Zinn-Justin
+ * @copyright 2026 Doug Torrance
+ */
+
+/**
  * Prism grammar for Macaulay2.
  *
  * The default export follows refractor's syntax convention, so it can be
