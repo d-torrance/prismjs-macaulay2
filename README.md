@@ -120,6 +120,12 @@ To run the test suite, run:
 The tests in `test/languages/macaulay2` use the same format as
 [Prism's own language tests](https://github.com/PrismJS/prism/blob/master/test-suite.html).
 
+To check that the package's exports and type declarations resolve correctly
+for its consumers, using [publint](https://publint.dev) and
+[Are the Types Wrong?](https://arethetypeswrong.github.io), run:
+
+    npm run check:package
+
 ## History
 
 The grammar and theme were written by Paul Zinn-Justin for

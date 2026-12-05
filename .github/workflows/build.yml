@@ -29,6 +29,8 @@ jobs:
         run: npm clean-install
       - name: Lint
         run: npm run lint
+      - name: Check package
+        run: npm run check:package
 
   test:
     runs-on: ubuntu-latest
