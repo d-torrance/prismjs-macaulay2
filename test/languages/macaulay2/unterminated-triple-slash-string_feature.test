@@ -1,0 +1,14 @@
+x = ///an unterminated
+"string" -- with an even run of slashes //
+
+----------------------------------------------------
+
+[
+	"x ",
+	["operator", "="],
+	["string", "///an unterminated\n\"string\" -- with an even run of slashes //"]
+]
+
+----------------------------------------------------
+
+Checks that a triple-slash string without its closing odd run of slashes runs to the end of input.

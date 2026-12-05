@@ -1,0 +1,14 @@
+x = "an unterminated
+-- string \"with\" a trailing \
+
+----------------------------------------------------
+
+[
+	"x ",
+	["operator", "="],
+	["string", "\"an unterminated\n-- string \\\"with\\\" a trailing \\"]
+]
+
+----------------------------------------------------
+
+Checks that a double-quoted string without its closing quote runs to the end of input, including a trailing backslash.
