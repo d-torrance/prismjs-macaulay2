@@ -22,7 +22,7 @@
   "type": "module",
   "main": "dist/index.cjs",
   "module": "src/macaulay2.js",
-  "types": "index.d.ts",
+  "types": "index.d.cts",
   "exports": {
     ".": {
       "import": {
