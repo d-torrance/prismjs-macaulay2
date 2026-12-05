@@ -1,0 +1,15 @@
+@use "banner";
+@use "rules";
+
+@include banner.banner("Macaulay2 dark theme for Prism");
+
+@include rules.rules(
+  (
+    comment: #8ea5c1,
+    constant: #8bc4ff,
+    string: #f5b1cf,
+    keyword: #d7b5ff,
+    function: #9bc8ff,
+    class-name: #9cda93,
+  )
+);

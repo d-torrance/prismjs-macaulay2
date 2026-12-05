@@ -42,13 +42,14 @@
     "dist/",
     "generate-grammar/macaulay2.js.in",
     "src/",
-    "themes/",
+    "themes/*.css",
     "index.d.ts",
     "index.d.cts"
   ],
   "sideEffects": true,
   "scripts": {
-    "build": "rollup -c",
+    "build": "rollup -c && npm run build:themes",
+    "build:themes": "sass --no-source-map themes/src:themes",
     "prepack": "npm run build",
     "test": "npm run typecheck && node --test test/test.js",
     "typecheck": "tsc --project test/types",
@@ -77,6 +78,7 @@
     "publint": "^0.3.25",
     "refractor": "^5.0.0",
     "rollup": "^4.69.1",
+    "sass": "^1.108.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0"
   }

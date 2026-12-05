@@ -77,13 +77,16 @@ refractor.register(macaulay2);
 ### Theme
 
 The colors used in the Macaulay2 documentation are in
-`themes/prism-macaulay2.css`. That file only sets token colors, so load it
-after a full Prism theme:
+`themes/prism-macaulay2.css`:
 
 ```html
-<link rel="stylesheet" href="/path/to/prism.css" />
 <link rel="stylesheet" href="/path/to/prism-macaulay2.css" />
 ```
+
+A dark version is in `themes/prism-macaulay2-dark.css`.
+
+Both only set token colors, so they work with a site's own code styling or on
+top of another Prism theme.
 
 The grammar uses Prism's standard token names (`comment`, `string`, `keyword`,
 `class-name`, `function`, `boolean`, `constant`, `number`, `operator`, and
@@ -91,7 +94,7 @@ The grammar uses Prism's standard token names (`comment`, `string`, `keyword`,
 
 ## Building and testing
 
-To build the files in `dist`, run:
+To build the files in `dist` and the themes in `themes`, run:
 
     npm run build
 
