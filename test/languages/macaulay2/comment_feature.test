@@ -36,7 +36,11 @@ toString \-* also a comment *- {1, 2}
 	["function", "toString"],
 	["operator", "\\"],
 	["comment", "-* also a comment *-"],
-	" {1, 2}\n",
+	["punctuation", "{"],
+	"1",
+	["punctuation", ","],
+	" 2",
+	["punctuation", "}"],
 	["comment", "-* unterminated"]
 ]
 
