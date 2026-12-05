@@ -62,13 +62,11 @@ jobs:
 
   update:
     runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/macaulay2/testbot
     steps:
       - uses: actions/checkout@v7
-      - name: Install Macaulay2
-        run: |
-          sudo add-apt-repository -y ppa:macaulay2/macaulay2
-          sudo apt-get -y --no-install-recommends install macaulay2
       - name: Update language
         run: |
-          npm run update
-          git diff --exit-code src/macaulay2.js
+          M2 --script generate-grammar/generate-grammar.m2
+          git -c safe.directory="$PWD" diff --exit-code src/macaulay2.js
