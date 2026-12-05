@@ -86,8 +86,8 @@ after a full Prism theme:
 ```
 
 The grammar uses Prism's standard token names (`comment`, `string`, `keyword`,
-`class-name`, `function`, `constant`, `number`, `operator`, and `punctuation`),
-so any Prism theme works.
+`class-name`, `function`, `boolean`, `constant`, `number`, `operator`, and
+`punctuation`), so any Prism theme works.
 
 ## Building and testing
 

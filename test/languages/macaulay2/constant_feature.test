@@ -1,5 +1,3 @@
-true
-false
 null
 pi
 infinity
@@ -8,8 +6,6 @@ stdio
 ----------------------------------------------------
 
 [
-	["constant", "true"],
-	["constant", "false"],
 	["constant", "null"],
 	["constant", "pi"],
 	["constant", "infinity"],
