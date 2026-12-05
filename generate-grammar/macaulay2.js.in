@@ -47,6 +47,8 @@ export default function macaulay2(Prism) {
       /\b(?:@M2DATATYPES@)\b/,
     function:
       /\b(?:@M2FUNCTIONS@)\b/,
+    // ahead of constant, which also lists true and false
+    boolean: /\b(?:false|true)\b/,
     constant:
       /\b(?:@M2CONSTANTS@)\b/,
     // not after a name character (x2) or a dot, except for x.5 (x applied to

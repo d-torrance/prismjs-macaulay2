@@ -1,0 +1,15 @@
+true
+false
+trueValue
+
+----------------------------------------------------
+
+[
+	["boolean", "true"],
+	["boolean", "false"],
+	"\ntrueValue"
+]
+
+----------------------------------------------------
+
+Checks true and false, which would otherwise be constants, and that they aren't matched inside a longer name.
