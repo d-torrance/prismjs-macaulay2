@@ -1,0 +1,51 @@
+f(a, b); {1} [2]
+<|v, w|>
+R^(*)
+g((*))
+f()
+(*x) (x*)
+
+----------------------------------------------------
+
+[
+	"f",
+	["punctuation", "("],
+	"a",
+	["punctuation", ","],
+	" b",
+	["punctuation", ")"],
+	["punctuation", ";"],
+	["punctuation", "{"],
+	"1",
+	["punctuation", "}"],
+	["punctuation", "["],
+	"2",
+	["punctuation", "]"],
+	["punctuation", "<|"],
+	"v",
+	["punctuation", ","],
+	" w",
+	["punctuation", "|>"],
+	"\nR",
+	["operator", "^"],
+	["operator", "(*)"],
+	"\ng",
+	["punctuation", "("],
+	["operator", "(*)"],
+	["punctuation", ")"],
+	"\nf",
+	["punctuation", "("],
+	["punctuation", ")"],
+	["punctuation", "("],
+	["operator", "*"],
+	"x",
+	["punctuation", ")"],
+	["punctuation", "("],
+	"x",
+	["operator", "*"],
+	["punctuation", ")"]
+]
+
+----------------------------------------------------
+
+Checks that delimiters are punctuation, including <| and |>, which would otherwise be split into the operators <, |, and >, and that the parentheses in the operator (*) are not, while those around a unary * are.

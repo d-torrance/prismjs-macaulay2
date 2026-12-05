@@ -49,6 +49,11 @@ export default function macaulay2(Prism) {
       /\b(?:@M2FUNCTIONS@)\b/,
     constant:
       /\b(?:@M2CONSTANTS@)\b/,
+    // the parentheses in the operator (*) are left for the operator rule
+    punctuation: {
+      pattern: /<\||\|>|[[\]{},;]|\((?!\*\))|(^|[^*]|[^(]\*)\)/,
+      lookbehind: true,
+    },
     operator:
       /@M2OPERATORS@/,
   };
