@@ -1,0 +1,33 @@
+42 3.14 1. .5
+0x1F 0o17 0b101
+1e10 2.5E-3 1.5p100e3
+1..5
+x2 α2 x_1
+f.5
+
+----------------------------------------------------
+
+[
+	["number", "42"],
+	["number", "3.14"],
+	["number", "1."],
+	["number", ".5"],
+	["number", "0x1F"],
+	["number", "0o17"],
+	["number", "0b101"],
+	["number", "1e10"],
+	["number", "2.5E-3"],
+	["number", "1.5p100e3"],
+	["number", "1"],
+	["operator", ".."],
+	["number", "5"],
+	"\nx2 α2 x",
+	["operator", "_"],
+	["number", "1"],
+	"\nf",
+	["number", ".5"]
+]
+
+----------------------------------------------------
+
+Checks integers, decimals, hexadecimal, octal, and binary literals, precision and exponents, that 1..5 is a range rather than the decimal 1. followed by .5, that digits in a name are not numbers, and that f.5 is f applied to .5.
