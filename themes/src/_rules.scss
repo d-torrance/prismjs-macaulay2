@@ -1,0 +1,29 @@
+@use "sass:map";
+
+@mixin rules($colors) {
+  .token.comment {
+    color: map.get($colors, comment);
+  }
+
+  .token.boolean,
+  .token.constant {
+    color: map.get($colors, constant);
+  }
+
+  .token.net,
+  .token.string {
+    color: map.get($colors, string);
+  }
+
+  .token.keyword {
+    color: map.get($colors, keyword);
+  }
+
+  .token.function {
+    color: map.get($colors, function);
+  }
+
+  .token.class-name {
+    color: map.get($colors, class-name);
+  }
+}
