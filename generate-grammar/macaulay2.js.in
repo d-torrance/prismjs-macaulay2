@@ -49,6 +49,13 @@ export default function macaulay2(Prism) {
       /\b(?:@M2FUNCTIONS@)\b/,
     constant:
       /\b(?:@M2CONSTANTS@)\b/,
+    // not after a name character (x2) or a dot, except for x.5 (x applied to
+    // .5) and ranges (1..5)
+    number: {
+      pattern:
+        /(^|[^A-Za-z\d'$\x80-\x9F\xC0-\xD6\xD8-\xF6\xF8-\u217F\u2400-\u27BF\u2800-\u28FF\u2C00-\uFFFF.]|\.\.|[A-Za-z\d'$\x80-\x9F\xC0-\xD6\xD8-\xF6\xF8-\u217F\u2400-\u27BF\u2800-\u28FF\u2C00-\uFFFF](?=\.\d))(?:0[xX][\da-fA-F]+|0[oO][0-7]+|0[bB][01]+|(?:\d+(?:\.(?!\.)\d*)?|\.\d+)(?:p\d+)?(?:[eE][+-]?\d+)?)/,
+      lookbehind: true,
+    },
     // the parentheses in the operator (*) are left for the operator rule
     punctuation: {
       pattern: /<\||\|>|[[\]{},;]|\((?!\*\))|(^|[^*]|[^(]\*)\)/,
