@@ -37,6 +37,11 @@ jobs:
       matrix:
         # supported Node.js release lines: https://github.com/nodejs/Release
         node-version: [22, 24, 26]
+        prismjs: [locked]
+        include:
+          # the oldest Prism allowed by peerDependencies
+          - node-version: 22
+            prismjs: 1.29.0
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -45,6 +50,9 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm clean-install
+      - name: Install Prism ${{ matrix.prismjs }}
+        if: matrix.prismjs != 'locked'
+        run: npm install --no-save prismjs@${{ matrix.prismjs }}
       - name: Build
         run: npm run build
       - name: Test
