@@ -54,12 +54,14 @@
     "typecheck": "tsc --project test/types",
     "update": "M2 --script generate-grammar/generate-grammar.m2",
     "format": "prettier --write .",
-    "lint": "prettylint . && eslint ."
+    "lint": "prettylint . && eslint .",
+    "check:package": "npm run build && publint && attw --pack"
   },
   "peerDependencies": {
     "prismjs": "^1.29.0"
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.1",
     "@eslint/markdown": "^9.0.0",
@@ -71,6 +73,7 @@
     "prettier": "^3.10.1",
     "prettylint": "^2.0.0",
     "prismjs": "^1.30.0",
+    "publint": "^0.3.25",
     "refractor": "^5.0.0",
     "rollup": "^4.69.1",
     "typescript": "^6.0.3",
