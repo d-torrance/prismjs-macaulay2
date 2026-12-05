@@ -21,6 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
       - name: Install dependencies
         run: npm clean-install
       - name: Lint
@@ -28,8 +32,17 @@ jobs:
 
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # supported Node.js release lines: https://github.com/nodejs/Release
+        node-version: [22, 24, 26]
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
       - name: Install dependencies
         run: npm clean-install
       - name: Build
