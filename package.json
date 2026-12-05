@@ -14,7 +14,7 @@
   "homepage": "https://github.com/d-torrance/prismjs-macaulay2",
   "repository": {
     "type": "git",
-    "url": "https://github.com/d-torrance/prismjs-macaulay2.git"
+    "url": "git+https://github.com/d-torrance/prismjs-macaulay2.git"
   },
   "bugs": {
     "url": "https://github.com/d-torrance/prismjs-macaulay2/issues"
