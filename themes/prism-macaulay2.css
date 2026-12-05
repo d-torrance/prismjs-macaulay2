@@ -15,6 +15,7 @@
   color: #004060;
 }
 
+.token.net,
 .token.string {
   color: #8b2252;
 }
