@@ -49,6 +49,8 @@ export default function macaulay2(Prism) {
       /\b(?:@M2FUNCTIONS@)\b/,
     constant:
       /\b(?:@M2CONSTANTS@)\b/,
+    operator:
+      /@M2OPERATORS@/,
   };
   Prism.languages.m2 = Prism.languages.macaulay2;
 }
