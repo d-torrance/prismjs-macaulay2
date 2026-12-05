@@ -1,0 +1,40 @@
+x //= 2
+a >> b
+1 ..< 5
+p <==> q
+x -> x^2
+x \\ y
+R^(*)
+a · b ⊠ c
+f(a, b); {1} [2]
+
+----------------------------------------------------
+
+[
+	"x ",
+	["operator", "//="],
+	" 2\na ",
+	["operator", ">>"],
+	" b\n1 ",
+	["operator", "..<"],
+	" 5\np ",
+	["operator", "<==>"],
+	" q\nx ",
+	["operator", "->"],
+	" x",
+	["operator", "^"],
+	"2\nx ",
+	["operator", "\\\\"],
+	" y\nR",
+	["operator", "^"],
+	["operator", "(*)"],
+	"\na ",
+	["operator", "·"],
+	" b ",
+	["operator", "⊠"],
+	" c\nf(a, b); {1} [2]"
+]
+
+----------------------------------------------------
+
+Checks that the longest operator wins, that operators containing \ and / are escaped correctly, and that brackets, commas, and semicolons are not operators.
