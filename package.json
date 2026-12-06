@@ -1,6 +1,6 @@
 {
   "name": "prismjs-macaulay2",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Prism syntax highlighting for Macaulay2",
   "keywords": [
     "macaulay2",
