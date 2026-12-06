@@ -4,7 +4,7 @@
  * prismjs-macaulay2 <https://github.com/d-torrance/prismjs-macaulay2>
  *
  * @license MIT
- * @copyright 2018 Paul Zinn-Justin
+ * @copyright 2018-2026 Paul Zinn-Justin
  * @copyright 2026 Doug Torrance
  */
 
