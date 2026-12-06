@@ -7,6 +7,8 @@ line"
 ///a "string" with quotes///
 ///a // b///
 ////foo/////
+/// 2 //// 3 ///// | 5
+////// | 5
 ///foo////
 ///
 
@@ -21,6 +23,12 @@ line"
 	["string", "///a \"string\" with quotes///"],
 	["string", "///a // b///"],
 	["string", "////foo/////"],
+	["string", "/// 2 //// 3 /////"],
+	["operator", "|"],
+	["number", "5"],
+	["string", "//////"],
+	["operator", "|"],
+	["number", "5"],
 	["string", "///foo////\n///"]
 ]
 
