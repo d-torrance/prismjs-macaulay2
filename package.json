@@ -40,7 +40,6 @@
   },
   "files": [
     "dist/",
-    "generate-grammar/macaulay2.js.in",
     "src/",
     "themes/*.css",
     "index.d.ts",
