@@ -103,19 +103,6 @@ release of Macaulay2, run the following command. It requires Macaulay2.
 
     npm run update
 
-The template `generate-grammar/macaulay2.js.in` is included in the npm
-package, so projects that need symbols from a newer Macaulay2 (such as
-Macaulay2 itself, when building its documentation) can generate the grammar
-themselves using the `generateGrammar` method from Macaulay2's `Style` package:
-
-```m2
-needsPackage "Style"
-generateGrammar(
-    "node_modules/prismjs-macaulay2/generate-grammar/macaulay2.js.in",
-    "macaulay2.js",
-    demark_"|")
-```
-
 To run the test suite, run:
 
     npm test
