@@ -76,8 +76,8 @@
     "prismjs": "^1.30.0",
     "publint": "^0.3.25",
     "refractor": "^5.0.0",
-    "rollup": "^4.69.1",
-    "sass": "^1.108.2",
+    "rollup": "^5.2.1",
+    "sass": "^2.3.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0"
   }
